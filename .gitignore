@@ -2,3 +2,6 @@
 node_modules/
 *.log
 .DS_Store
+
+demo-assets/*.mp4
+demo-assets/slides/
