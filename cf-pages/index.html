@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LongTail Lens — Traceable Solana Token Reports</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>🔍 LongTail Lens</h1>
+  <p class="tagline">Solana token due-diligence reports where <strong>every number is traceable</strong> to its CoinGecko API source — endpoint and fetch time shown on every section.</p>
+</header>
+
+<main>
+  <section class="controls">
+    <div class="presets" id="presets"></div>
+    <form id="searchForm">
+      <input id="searchInput" type="text" placeholder="Search by name or CoinGecko id (e.g. bonk, pyth-network)" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <div id="searchResults"></div>
+    <div class="ranges" role="group" aria-label="Time range">
+      <button data-days="7">7d</button>
+      <button data-days="30" class="active">30d</button>
+      <button data-days="90">90d</button>
+    </div>
+  </section>
+
+  <div id="status" class="status">Pick a token to generate a report.</div>
+  <div id="report" hidden>
+    <section class="card" id="snapshotCard"></section>
+    <section class="card">
+      <h2>Price chart</h2>
+      <canvas id="chart" width="900" height="280"></canvas>
+      <div class="derived" id="derived"></div>
+      <p class="source" id="chartSource"></p>
+    </section>
+    <section class="card" id="peersCard"></section>
+    <section class="card" id="riskCard"></section>
+    <section class="card" id="onchainCard"></section>
+    <section class="card">
+      <h2>Sources &amp; attribution</h2>
+      <ul id="sourceList"></ul>
+      <p>Data provided by <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a> and the CoinGecko API. On-chain mint data comes from the Solana mainnet public RPC. Report generated <span id="generatedAt"></span>.</p>
+      <p class="disclaimer" id="disclaimer"></p>
+      <button id="copyLink">Copy shareable link</button>
+    </section>
+  </div>
+</main>
+<footer>LongTail Lens · Built for the Superteam Earn Long Tail hackathon (Analytics, Data &amp; Media track) · Not financial advice.</footer>
+<script src="/app.js"></script>
+</body>
+</html>

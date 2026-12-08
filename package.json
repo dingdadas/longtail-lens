@@ -1,0 +1,1 @@
+{"description":"LongTail Lens — Solana token due-diligence reports where every number is traceable to its CoinGecko API source.","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"longtail-lens","scripts":{"check":"node --check server.js && node --check public/app.js","start":"node server.js"},"type":"commonjs","version":"1.0.0"}
