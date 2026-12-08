@@ -1,0 +1,1 @@
+{"description":"Marks this folder as ESM so the Pages Functions can be imported/tested under Node locally. Cloudflare Pages ignores this file.","name":"longtail-lens-cf-pages","private":true,"type":"module"}
